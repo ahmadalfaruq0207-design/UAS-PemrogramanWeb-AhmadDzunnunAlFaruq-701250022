@@ -1,7 +1,5 @@
 
-# ParkirKu
 
-Aplikasi Sistem Pengelolaan Parkir Mobil berbasis web.
 
 ## Deskripsi
 ParkirKu merupakan aplikasi yang digunakan untuk membantu pencatatan kendaraan masuk dan keluar, menghitung biaya parkir, serta menyimpan riwayat transaksi parkir.
