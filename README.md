@@ -25,5 +25,4 @@
 ## Database
 Nama database: `db_parkirku`
 
-## Pengembang
-Ahmad Dzunnun Al Faruq
+
