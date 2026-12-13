@@ -17,10 +17,7 @@
 - Bootstrap
 - CSS
 
-## Tarif Parkir
-- Jam pertama: Rp5.000
-- Setiap jam berikutnya: Rp3.000
-- Tarif maksimal: Rp25.000
+
 
 ## Database
 Nama database: `db_parkirku`
